@@ -1,0 +1,19 @@
+# Build outputs
+/menuu
+/arbiterr
+/game_uii
+/aspp
+*.o
+*.obj
+*.exe
+
+# Local/editor files
+.codex-build/
+.vscode/
+.idea/
+*.swp
+
+# OS and browser metadata
+.DS_Store
+Thumbs.db
+*Zone.Identifier

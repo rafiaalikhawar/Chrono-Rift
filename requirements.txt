@@ -1,0 +1,15 @@
+# Extra apt packages for the Docker image.
+#
+# The main project dependencies are already installed directly in Dockerfile:
+# build-essential
+# cmake
+# gdb
+# libsfml-dev
+# libsdl2-dev
+# libglfw3-dev
+# libncurses-dev
+#
+# Keep this file for any future extra apt packages needed by the project.
+# Add one package name per line, without comments on the same line.
+#
+# No extra packages are required right now.
